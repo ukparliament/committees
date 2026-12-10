@@ -21,9 +21,6 @@ gem "tzinfo-data", platforms: %i[ windows jruby ]
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
-# Add rollbar for exception notifications
-gem "rollbar"
-
 # Extra gems
 gem "irb"
 gem "json"
